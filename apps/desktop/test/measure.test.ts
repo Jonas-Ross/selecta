@@ -123,7 +123,7 @@ function apiWith(metrognome: object) {
 
   return {
     cache: base.cacheInstance,
-    call: createApi(deps, {} as AgentSessions, artwork, async () => []),
+    call: createApi(deps, {} as unknown as AgentSessions, artwork, async () => []),
   };
 }
 
