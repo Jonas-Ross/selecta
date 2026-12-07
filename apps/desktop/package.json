@@ -26,11 +26,11 @@
   },
   "devDependencies": {
     "@modelcontextprotocol/client": "2.4.0",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@types/mdast": "4.0.4",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "electron": "^45.5.0",
+    "electron": "^45.6.1",
     "electron-builder": "^26.18.0",
     "selecta": "0.1.0"
   },
