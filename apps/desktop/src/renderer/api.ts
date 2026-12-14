@@ -1,10 +1,5 @@
 // The preload's bridge to the host: the renderer's only way out.
 import type { SelectaApi } from '../shared/protocol.js';
 
-declare global {
-  interface Window {
-    selecta: SelectaApi;
-  }
-}
-
-export const { selecta } = window;
+// A cast rather than `declare global`, which crashes oxlint 1.97's JS plugin host.
+export const { selecta } = window as unknown as { selecta: SelectaApi };
